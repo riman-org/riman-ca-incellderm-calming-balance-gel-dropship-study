@@ -862,5 +862,9 @@
       ],
       "conclusion": "Le Gel Apaisant Équilibrant d'INCELLDERM démontre une compatibilité dermatologique supérieure avec les microclimats hivernaux canadiens, comme en témoigne une note Top-2-Box de 93.0 % pour l'adéquation de l'hydratation. Cependant, la viabilité commerciale du modèle de Drop-Shipping à Zéro Inventaire sans abonnements automatiques est actuellement limitée par une faible confiance dans les marges (19.0 %) et une forte anxiété concernant la rétention client (96.0 %). Le NPS de +0.5 reflète une base de consommateurs largement passive qui apprécie l'efficacité du produit mais manque d'incitations structurelles pour un plaidoyer agressif. Pour que RIMAN Skincare et INCELLDERM réussissent dans ce segment, les interventions stratégiques doivent se concentrer sur l'autonomisation des planificateurs indépendants grâce à des bibliothèques complètes d'actifs marketing et de kits d'échantillons, tout en affinant le modèle économique pour alléger les risques de trésorerie. Le passage de la logistique automatisée à des cycles de réachat à haute touche et basés sur la consultation s'aligne avec les préférences de 66.5 % de la démographie cible, offrant une voie viable pour une croissance durable sur le marché canadien."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
